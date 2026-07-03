@@ -1,0 +1,34 @@
+# ==========================================
+# Root .gitignore for Monorepo
+# ==========================================
+
+# IDEs and System files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# Frontend (Angular) exclusions
+frontend/node_modules/
+frontend/.angular/
+frontend/dist/
+frontend/.editorconfig
+frontend/.postcssrc.json
+
+# Backend (Spring Boot) exclusions
+backend/target/
+backend/HELP.md
+backend/*.log
+backend/bin/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# Temporary / OS files
+*.tmp
+*.bak
